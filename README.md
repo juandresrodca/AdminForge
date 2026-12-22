@@ -191,10 +191,10 @@ return ToolResult.Build()
 You never write HTML. The form is generated from the attributes, the results are
 rendered by the core, and your tool looks exactly like every other one.
 
-**→ [CONTRIBUTING.md](CONTRIBUTING.md)** has the full walkthrough.
-**→ [ARCHITECTURE.md](ARCHITECTURE.md)** explains how the registry, the form generator
-and the SSRF guard fit together.
-**→ [SUPPORT.md](SUPPORT.md)** is where to take a question instead: getting it running,
+**→ [CONTRIBUTING.md](CONTRIBUTING.md)** has the full walkthrough.<br/>
+**→ [ARCHITECTURE.md](ARCHITECTURE.md)** explains how the registry, the form generator<br/>
+and the SSRF guard fit together.<br/>
+**→ [SUPPORT.md](SUPPORT.md)** is where to take a question instead: getting it running,<br/>
 a tool answering wrongly, or something that should not be public.
 
 ### Good first issues
